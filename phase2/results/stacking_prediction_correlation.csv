@@ -1,0 +1,4 @@
+,Random Forest (scratch),Gradient Boosting,k-nearest neighbours
+Random Forest (scratch),1.0,0.7803031365270277,0.3258722596352644
+Gradient Boosting,0.7803031365270277,1.0,0.3657100255414345
+k-nearest neighbours,0.3258722596352644,0.3657100255414345,1.0

@@ -1,0 +1,451 @@
+method,model,k,fold,f1,auc
+all 56 features (Phase 1),Gradient Boosting,56,0,0.38095238095238093,0.6219158200290276
+all 56 features (Phase 1),Random Forest (scratch),56,0,0.4186046511627907,0.691944847605225
+duplicates removed,Gradient Boosting,43,0,0.38095238095238093,0.6182873730043541
+duplicates removed,Random Forest (scratch),43,0,0.42857142857142855,0.6901306240928883
+"mutual information, top k",Gradient Boosting,5,0,0.4186046511627907,0.6367924528301886
+"mutual information, top k",Random Forest (scratch),5,0,0.4888888888888889,0.6767053701015964
+"mutual information, top k",Gradient Boosting,10,0,0.4186046511627907,0.5863570391872279
+"mutual information, top k",Random Forest (scratch),10,0,0.46511627906976744,0.6411465892597968
+"mutual information, top k",Gradient Boosting,15,0,0.45454545454545453,0.6186502177068215
+"mutual information, top k",Random Forest (scratch),15,0,0.4782608695652174,0.717343976777939
+"mutual information, top k",Gradient Boosting,20,0,0.41025641025641024,0.6030478955007257
+"mutual information, top k",Random Forest (scratch),20,0,0.5106382978723404,0.6937590711175617
+"mutual information, top k",Gradient Boosting,30,0,0.3333333333333333,0.5566037735849056
+"mutual information, top k",Random Forest (scratch),30,0,0.3902439024390244,0.6393323657474601
+permutation elimination,Gradient Boosting,35,0,0.4,0.6574746008708273
+permutation elimination,Random Forest (scratch),35,0,0.4090909090909091,0.6897677793904209
+permutation elimination,Gradient Boosting,30,0,0.35,0.6741654571843251
+permutation elimination,Random Forest (scratch),30,0,0.46808510638297873,0.7220609579100146
+permutation elimination,Gradient Boosting,25,0,0.32558139534883723,0.6407837445573294
+permutation elimination,Random Forest (scratch),25,0,0.43478260869565216,0.7097242380261248
+permutation elimination,Gradient Boosting,20,0,0.38095238095238093,0.6923076923076923
+permutation elimination,Random Forest (scratch),20,0,0.358974358974359,0.7318577648766328
+permutation elimination,Gradient Boosting,15,0,0.5283018867924528,0.6422351233671988
+permutation elimination,Random Forest (scratch),15,0,0.46511627906976744,0.7278664731494919
+permutation elimination,Gradient Boosting,10,0,0.34782608695652173,0.6458635703918723
+permutation elimination,Random Forest (scratch),10,0,0.425531914893617,0.7311320754716982
+permutation elimination,Gradient Boosting,5,0,0.40816326530612246,0.6560232220609579
+permutation elimination,Random Forest (scratch),5,0,0.509090909090909,0.6723512336719883
+"permutation, k chosen by nested CV",Gradient Boosting,-1,0,0.38095238095238093,0.6923076923076923
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,0,0.509090909090909,0.6723512336719883
+all 56 features (Phase 1),Gradient Boosting,56,1,0.43902439024390244,0.6037735849056604
+all 56 features (Phase 1),Random Forest (scratch),56,1,0.41025641025641024,0.6538461538461539
+duplicates removed,Gradient Boosting,43,1,0.43902439024390244,0.6110304789550073
+duplicates removed,Random Forest (scratch),43,1,0.45,0.6640058055152395
+"mutual information, top k",Gradient Boosting,5,1,0.43902439024390244,0.5645863570391874
+"mutual information, top k",Random Forest (scratch),5,1,0.41509433962264153,0.5954281567489115
+"mutual information, top k",Gradient Boosting,10,1,0.25,0.4691582002902758
+"mutual information, top k",Random Forest (scratch),10,1,0.43902439024390244,0.6233671988388969
+"mutual information, top k",Gradient Boosting,15,1,0.34146341463414637,0.5014513788098693
+"mutual information, top k",Random Forest (scratch),15,1,0.4444444444444444,0.5794629898403483
+"mutual information, top k",Gradient Boosting,20,1,0.37209302325581395,0.5355587808417996
+"mutual information, top k",Random Forest (scratch),20,1,0.47619047619047616,0.5878084179970974
+"mutual information, top k",Gradient Boosting,30,1,0.3333333333333333,0.5181422351233671
+"mutual information, top k",Random Forest (scratch),30,1,0.3902439024390244,0.5874455732946299
+permutation elimination,Gradient Boosting,35,1,0.45454545454545453,0.6095791001451378
+permutation elimination,Random Forest (scratch),35,1,0.3783783783783784,0.6400580551523947
+permutation elimination,Gradient Boosting,30,1,0.43902439024390244,0.6349782293178519
+permutation elimination,Random Forest (scratch),30,1,0.35,0.6647314949201742
+permutation elimination,Gradient Boosting,25,1,0.5238095238095238,0.679245283018868
+permutation elimination,Random Forest (scratch),25,1,0.41025641025641024,0.6915820029027576
+permutation elimination,Gradient Boosting,20,1,0.47619047619047616,0.6719883889695211
+permutation elimination,Random Forest (scratch),20,1,0.3902439024390244,0.701378809869376
+permutation elimination,Gradient Boosting,15,1,0.5116279069767442,0.6364296081277214
+permutation elimination,Random Forest (scratch),15,1,0.47619047619047616,0.702467343976778
+permutation elimination,Gradient Boosting,10,1,0.47619047619047616,0.6164731494920175
+permutation elimination,Random Forest (scratch),10,1,0.56,0.7100870827285922
+permutation elimination,Gradient Boosting,5,1,0.5454545454545454,0.715166908563135
+permutation elimination,Random Forest (scratch),5,1,0.5357142857142857,0.7126269956458636
+"permutation, k chosen by nested CV",Gradient Boosting,-1,1,0.47619047619047616,0.6164731494920175
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,1,0.56,0.7100870827285922
+all 56 features (Phase 1),Gradient Boosting,56,2,0.37209302325581395,0.6734397677793904
+all 56 features (Phase 1),Random Forest (scratch),56,2,0.44,0.6738026124818577
+duplicates removed,Gradient Boosting,43,2,0.36363636363636365,0.6509433962264151
+duplicates removed,Random Forest (scratch),43,2,0.4583333333333333,0.6756168359941945
+"mutual information, top k",Gradient Boosting,5,2,0.4,0.6480406386066764
+"mutual information, top k",Random Forest (scratch),5,2,0.46808510638297873,0.6705370101596516
+"mutual information, top k",Gradient Boosting,10,2,0.3829787234042553,0.5921625544267054
+"mutual information, top k",Random Forest (scratch),10,2,0.45454545454545453,0.622278664731495
+"mutual information, top k",Gradient Boosting,15,2,0.46808510638297873,0.6451378809869377
+"mutual information, top k",Random Forest (scratch),15,2,0.4782608695652174,0.6295355587808419
+"mutual information, top k",Gradient Boosting,20,2,0.5098039215686274,0.660377358490566
+"mutual information, top k",Random Forest (scratch),20,2,0.5,0.6549346879535559
+"mutual information, top k",Gradient Boosting,30,2,0.4583333333333333,0.6516690856313497
+"mutual information, top k",Random Forest (scratch),30,2,0.4897959183673469,0.7079100145137881
+permutation elimination,Gradient Boosting,35,2,0.391304347826087,0.6458635703918723
+permutation elimination,Random Forest (scratch),35,2,0.4444444444444444,0.7216981132075473
+permutation elimination,Gradient Boosting,30,2,0.391304347826087,0.6748911465892597
+permutation elimination,Random Forest (scratch),30,2,0.4888888888888889,0.7006531204644413
+permutation elimination,Gradient Boosting,25,2,0.3829787234042553,0.6523947750362844
+permutation elimination,Random Forest (scratch),25,2,0.46808510638297873,0.7021044992743106
+permutation elimination,Gradient Boosting,20,2,0.391304347826087,0.658200290275762
+permutation elimination,Random Forest (scratch),20,2,0.46808510638297873,0.7039187227866471
+permutation elimination,Gradient Boosting,15,2,0.4,0.6484034833091437
+permutation elimination,Random Forest (scratch),15,2,0.4,0.6872278664731495
+permutation elimination,Gradient Boosting,10,2,0.46808510638297873,0.6977503628447025
+permutation elimination,Random Forest (scratch),10,2,0.56,0.7028301886792454
+permutation elimination,Gradient Boosting,5,2,0.43478260869565216,0.6941219158200291
+permutation elimination,Random Forest (scratch),5,2,0.48,0.724600870827286
+"permutation, k chosen by nested CV",Gradient Boosting,-1,2,0.46808510638297873,0.6977503628447025
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,2,0.48,0.724600870827286
+all 56 features (Phase 1),Gradient Boosting,56,3,0.4,0.5507982583454282
+all 56 features (Phase 1),Random Forest (scratch),56,3,0.4186046511627907,0.6600145137880986
+duplicates removed,Gradient Boosting,43,3,0.4,0.5515239477503628
+duplicates removed,Random Forest (scratch),43,3,0.38095238095238093,0.6560232220609579
+"mutual information, top k",Gradient Boosting,5,3,0.34285714285714286,0.5954281567489115
+"mutual information, top k",Random Forest (scratch),5,3,0.5098039215686274,0.6926705370101596
+"mutual information, top k",Gradient Boosting,10,3,0.32558139534883723,0.5406386066763426
+"mutual information, top k",Random Forest (scratch),10,3,0.5106382978723404,0.6796081277213353
+"mutual information, top k",Gradient Boosting,15,3,0.4090909090909091,0.5776487663280117
+"mutual information, top k",Random Forest (scratch),15,3,0.4878048780487805,0.6933962264150944
+"mutual information, top k",Gradient Boosting,20,3,0.32558139534883723,0.5943396226415094
+"mutual information, top k",Random Forest (scratch),20,3,0.45,0.6785195936139332
+"mutual information, top k",Gradient Boosting,30,3,0.35555555555555557,0.567489114658926
+"mutual information, top k",Random Forest (scratch),30,3,0.3902439024390244,0.6886792452830189
+permutation elimination,Gradient Boosting,35,3,0.3181818181818182,0.5660377358490566
+permutation elimination,Random Forest (scratch),35,3,0.3902439024390244,0.6690856313497824
+permutation elimination,Gradient Boosting,30,3,0.22727272727272727,0.5653120464441219
+permutation elimination,Random Forest (scratch),30,3,0.36363636363636365,0.6716255442670537
+permutation elimination,Gradient Boosting,25,3,0.19047619047619047,0.5776487663280117
+permutation elimination,Random Forest (scratch),25,3,0.4,0.6505805515239478
+permutation elimination,Gradient Boosting,20,3,0.27906976744186046,0.5312046444121916
+permutation elimination,Random Forest (scratch),20,3,0.4444444444444444,0.682510885341074
+permutation elimination,Gradient Boosting,15,3,0.3111111111111111,0.5986937590711174
+permutation elimination,Random Forest (scratch),15,3,0.4583333333333333,0.6977503628447024
+permutation elimination,Gradient Boosting,10,3,0.43478260869565216,0.6650943396226415
+permutation elimination,Random Forest (scratch),10,3,0.46808510638297873,0.7100870827285922
+permutation elimination,Gradient Boosting,5,3,0.5,0.7104499274310595
+permutation elimination,Random Forest (scratch),5,3,0.5106382978723404,0.7267779390420901
+"permutation, k chosen by nested CV",Gradient Boosting,-1,3,0.43478260869565216,0.6650943396226415
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,3,0.46808510638297873,0.7100870827285922
+all 56 features (Phase 1),Gradient Boosting,56,4,0.6086956521739131,0.8011611030478956
+all 56 features (Phase 1),Random Forest (scratch),56,4,0.4782608695652174,0.7079100145137882
+duplicates removed,Gradient Boosting,43,4,0.6086956521739131,0.7960812772133526
+duplicates removed,Random Forest (scratch),43,4,0.43902439024390244,0.7093613933236574
+"mutual information, top k",Gradient Boosting,5,4,0.5531914893617021,0.7376632801161104
+"mutual information, top k",Random Forest (scratch),5,4,0.5714285714285714,0.7398403483309144
+"mutual information, top k",Gradient Boosting,10,4,0.4888888888888889,0.7155297532656023
+"mutual information, top k",Random Forest (scratch),10,4,0.5,0.7325834542815676
+"mutual information, top k",Gradient Boosting,15,4,0.42857142857142855,0.693033381712627
+"mutual information, top k",Random Forest (scratch),15,4,0.5882352941176471,0.7402031930333817
+"mutual information, top k",Gradient Boosting,20,4,0.4888888888888889,0.7249637155297531
+"mutual information, top k",Random Forest (scratch),20,4,0.5882352941176471,0.7470972423802612
+"mutual information, top k",Gradient Boosting,30,4,0.4888888888888889,0.7532656023222061
+"mutual information, top k",Random Forest (scratch),30,4,0.5306122448979592,0.7285921625544267
+permutation elimination,Gradient Boosting,35,4,0.6,0.7772133526850508
+permutation elimination,Random Forest (scratch),35,4,0.5490196078431373,0.7445573294629899
+permutation elimination,Gradient Boosting,30,4,0.5116279069767442,0.7982583454281569
+permutation elimination,Random Forest (scratch),30,4,0.48,0.7187953555878084
+permutation elimination,Gradient Boosting,25,4,0.5454545454545454,0.772133526850508
+permutation elimination,Random Forest (scratch),25,4,0.4583333333333333,0.6777939042089985
+permutation elimination,Gradient Boosting,20,4,0.5333333333333333,0.7975326560232221
+permutation elimination,Random Forest (scratch),20,4,0.4782608695652174,0.694121915820029
+permutation elimination,Gradient Boosting,15,4,0.5454545454545454,0.7699564586357039
+permutation elimination,Random Forest (scratch),15,4,0.5555555555555556,0.7100870827285922
+permutation elimination,Gradient Boosting,10,4,0.5217391304347826,0.7663280116110305
+permutation elimination,Random Forest (scratch),10,4,0.5185185185185185,0.7209724238026125
+permutation elimination,Gradient Boosting,5,4,0.42105263157894735,0.762699564586357
+permutation elimination,Random Forest (scratch),5,4,0.6274509803921569,0.7804789550072568
+"permutation, k chosen by nested CV",Gradient Boosting,-1,4,0.42105263157894735,0.762699564586357
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,4,0.6274509803921569,0.7804789550072568
+all 56 features (Phase 1),Gradient Boosting,56,5,0.37209302325581395,0.7213352685050798
+all 56 features (Phase 1),Random Forest (scratch),56,5,0.5116279069767442,0.7391146589259797
+duplicates removed,Gradient Boosting,43,5,0.37209302325581395,0.7060957910014514
+duplicates removed,Random Forest (scratch),43,5,0.47619047619047616,0.7438316400580552
+"mutual information, top k",Gradient Boosting,5,5,0.358974358974359,0.6320754716981132
+"mutual information, top k",Random Forest (scratch),5,5,0.5084745762711864,0.6658200290275762
+"mutual information, top k",Gradient Boosting,10,5,0.4186046511627907,0.6451378809869377
+"mutual information, top k",Random Forest (scratch),10,5,0.4583333333333333,0.6545718432510885
+"mutual information, top k",Gradient Boosting,15,5,0.4186046511627907,0.6531204644412192
+"mutual information, top k",Random Forest (scratch),15,5,0.5,0.6904934687953556
+"mutual information, top k",Gradient Boosting,20,5,0.3902439024390244,0.6719883889695211
+"mutual information, top k",Random Forest (scratch),20,5,0.391304347826087,0.6578374455732947
+"mutual information, top k",Gradient Boosting,30,5,0.391304347826087,0.6298984034833092
+"mutual information, top k",Random Forest (scratch),30,5,0.37209302325581395,0.7362119013062409
+permutation elimination,Gradient Boosting,35,5,0.3333333333333333,0.716255442670537
+permutation elimination,Random Forest (scratch),35,5,0.43902439024390244,0.7656023222060958
+permutation elimination,Gradient Boosting,30,5,0.3,0.7082728592162554
+permutation elimination,Random Forest (scratch),30,5,0.4888888888888889,0.7645137880986939
+permutation elimination,Gradient Boosting,25,5,0.3,0.7227866473149491
+permutation elimination,Random Forest (scratch),25,5,0.42857142857142855,0.7735849056603773
+permutation elimination,Gradient Boosting,20,5,0.358974358974359,0.7525399129172714
+permutation elimination,Random Forest (scratch),20,5,0.3902439024390244,0.7645137880986937
+permutation elimination,Gradient Boosting,15,5,0.32432432432432434,0.7561683599419449
+permutation elimination,Random Forest (scratch),15,5,0.45454545454545453,0.7862844702467344
+permutation elimination,Gradient Boosting,10,5,0.45,0.7688679245283019
+permutation elimination,Random Forest (scratch),10,5,0.6086956521739131,0.81422351233672
+permutation elimination,Gradient Boosting,5,5,0.358974358974359,0.6788824383164006
+permutation elimination,Random Forest (scratch),5,5,0.3902439024390244,0.7322206095791002
+"permutation, k chosen by nested CV",Gradient Boosting,-1,5,0.358974358974359,0.6788824383164006
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,5,0.3902439024390244,0.7322206095791002
+all 56 features (Phase 1),Gradient Boosting,56,6,0.4782608695652174,0.6560232220609579
+all 56 features (Phase 1),Random Forest (scratch),56,6,0.6046511627906976,0.7155297532656023
+duplicates removed,Gradient Boosting,43,6,0.4782608695652174,0.6523947750362844
+duplicates removed,Random Forest (scratch),43,6,0.6046511627906976,0.7137155297532656
+"mutual information, top k",Gradient Boosting,5,6,0.5365853658536586,0.6175616835994193
+"mutual information, top k",Random Forest (scratch),5,6,0.5423728813559322,0.6400580551523948
+"mutual information, top k",Gradient Boosting,10,6,0.42857142857142855,0.636066763425254
+"mutual information, top k",Random Forest (scratch),10,6,0.5384615384615384,0.6357039187227866
+"mutual information, top k",Gradient Boosting,15,6,0.4444444444444444,0.61611030478955
+"mutual information, top k",Random Forest (scratch),15,6,0.5,0.6959361393323659
+"mutual information, top k",Gradient Boosting,20,6,0.4782608695652174,0.6444121915820029
+"mutual information, top k",Random Forest (scratch),20,6,0.5714285714285714,0.693033381712627
+"mutual information, top k",Gradient Boosting,30,6,0.4,0.6494920174165458
+"mutual information, top k",Random Forest (scratch),30,6,0.5909090909090909,0.6879535558780843
+permutation elimination,Gradient Boosting,35,6,0.5454545454545454,0.7314949201741654
+permutation elimination,Random Forest (scratch),35,6,0.5454545454545454,0.714078374455733
+permutation elimination,Gradient Boosting,30,6,0.5333333333333333,0.6879535558780842
+permutation elimination,Random Forest (scratch),30,6,0.5777777777777777,0.7311320754716981
+permutation elimination,Gradient Boosting,25,6,0.5581395348837209,0.6988388969521044
+permutation elimination,Random Forest (scratch),25,6,0.56,0.7177068214804064
+permutation elimination,Gradient Boosting,20,6,0.5217391304347826,0.7082728592162555
+permutation elimination,Random Forest (scratch),20,6,0.5714285714285714,0.727866473149492
+permutation elimination,Gradient Boosting,15,6,0.5106382978723404,0.7198838896952104
+permutation elimination,Random Forest (scratch),15,6,0.56,0.7256894049346879
+permutation elimination,Gradient Boosting,10,6,0.4782608695652174,0.658200290275762
+permutation elimination,Random Forest (scratch),10,6,0.5416666666666666,0.6948476052249637
+permutation elimination,Gradient Boosting,5,6,0.4888888888888889,0.7028301886792453
+permutation elimination,Random Forest (scratch),5,6,0.43478260869565216,0.7010159651669086
+"permutation, k chosen by nested CV",Gradient Boosting,-1,6,0.4782608695652174,0.658200290275762
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,6,0.43478260869565216,0.7010159651669086
+all 56 features (Phase 1),Gradient Boosting,56,7,0.47619047619047616,0.6618287373004355
+all 56 features (Phase 1),Random Forest (scratch),56,7,0.4583333333333333,0.6727140783744557
+duplicates removed,Gradient Boosting,43,7,0.47619047619047616,0.6603773584905661
+duplicates removed,Random Forest (scratch),43,7,0.4782608695652174,0.6897677793904209
+"mutual information, top k",Gradient Boosting,5,7,0.358974358974359,0.5493468795355588
+"mutual information, top k",Random Forest (scratch),5,7,0.36,0.6012336719883891
+"mutual information, top k",Gradient Boosting,10,7,0.42857142857142855,0.5718432510885342
+"mutual information, top k",Random Forest (scratch),10,7,0.425531914893617,0.6190130624092888
+"mutual information, top k",Gradient Boosting,15,7,0.3,0.54644412191582
+"mutual information, top k",Random Forest (scratch),15,7,0.4,0.6023222060957911
+"mutual information, top k",Gradient Boosting,20,7,0.43478260869565216,0.604499274310595
+"mutual information, top k",Random Forest (scratch),20,7,0.4090909090909091,0.6491291727140783
+"mutual information, top k",Gradient Boosting,30,7,0.45454545454545453,0.6661828737300436
+"mutual information, top k",Random Forest (scratch),30,7,0.4782608695652174,0.6832365747460087
+permutation elimination,Gradient Boosting,35,7,0.38095238095238093,0.648766328011611
+permutation elimination,Random Forest (scratch),35,7,0.4186046511627907,0.6618287373004355
+permutation elimination,Gradient Boosting,30,7,0.38095238095238093,0.6139332365747461
+permutation elimination,Random Forest (scratch),30,7,0.36363636363636365,0.6342525399129173
+permutation elimination,Gradient Boosting,25,7,0.3902439024390244,0.6313497822931786
+permutation elimination,Random Forest (scratch),25,7,0.43478260869565216,0.6596516690856313
+permutation elimination,Gradient Boosting,20,7,0.4,0.6516690856313498
+permutation elimination,Random Forest (scratch),20,7,0.45,0.6756168359941944
+permutation elimination,Gradient Boosting,15,7,0.45,0.6770682148040639
+permutation elimination,Random Forest (scratch),15,7,0.5365853658536586,0.7089985486211902
+permutation elimination,Gradient Boosting,10,7,0.4090909090909091,0.6589259796806967
+permutation elimination,Random Forest (scratch),10,7,0.5116279069767442,0.679245283018868
+permutation elimination,Gradient Boosting,5,7,0.5531914893617021,0.7213352685050799
+permutation elimination,Random Forest (scratch),5,7,0.5333333333333333,0.7060957910014515
+"permutation, k chosen by nested CV",Gradient Boosting,-1,7,0.3902439024390244,0.6313497822931786
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,7,0.5333333333333333,0.7060957910014515
+all 56 features (Phase 1),Gradient Boosting,56,8,0.36363636363636365,0.5754716981132075
+all 56 features (Phase 1),Random Forest (scratch),56,8,0.5238095238095238,0.7097242380261248
+duplicates removed,Gradient Boosting,43,8,0.36363636363636365,0.5776487663280117
+duplicates removed,Random Forest (scratch),43,8,0.5714285714285714,0.691944847605225
+"mutual information, top k",Gradient Boosting,5,8,0.3684210526315789,0.6360667634252539
+"mutual information, top k",Random Forest (scratch),5,8,0.43478260869565216,0.6393323657474601
+"mutual information, top k",Gradient Boosting,10,8,0.45454545454545453,0.5870827285921625
+"mutual information, top k",Random Forest (scratch),10,8,0.5333333333333333,0.6360667634252539
+"mutual information, top k",Gradient Boosting,15,8,0.4782608695652174,0.5820029027576198
+"mutual information, top k",Random Forest (scratch),15,8,0.4878048780487805,0.6295355587808418
+"mutual information, top k",Gradient Boosting,20,8,0.3111111111111111,0.5253991291727141
+"mutual information, top k",Random Forest (scratch),20,8,0.45,0.6661828737300435
+"mutual information, top k",Gradient Boosting,30,8,0.4166666666666667,0.5587808417997097
+"mutual information, top k",Random Forest (scratch),30,8,0.3684210526315789,0.6861393323657474
+permutation elimination,Gradient Boosting,35,8,0.42857142857142855,0.5957910014513788
+permutation elimination,Random Forest (scratch),35,8,0.45,0.6861393323657475
+permutation elimination,Gradient Boosting,30,8,0.3684210526315789,0.6219158200290276
+permutation elimination,Random Forest (scratch),30,8,0.5,0.6865021770682148
+permutation elimination,Gradient Boosting,25,8,0.3157894736842105,0.6066763425253991
+permutation elimination,Random Forest (scratch),25,8,0.5365853658536586,0.6534833091436866
+permutation elimination,Gradient Boosting,20,8,0.43902439024390244,0.5972423802612482
+permutation elimination,Random Forest (scratch),20,8,0.5116279069767442,0.6549346879535559
+permutation elimination,Gradient Boosting,15,8,0.3902439024390244,0.6375181422351234
+permutation elimination,Random Forest (scratch),15,8,0.6382978723404256,0.6879535558780842
+permutation elimination,Gradient Boosting,10,8,0.391304347826087,0.6531204644412192
+permutation elimination,Random Forest (scratch),10,8,0.5882352941176471,0.6839622641509434
+permutation elimination,Gradient Boosting,5,8,0.52,0.6763425253991292
+permutation elimination,Random Forest (scratch),5,8,0.5384615384615384,0.6712626995645864
+"permutation, k chosen by nested CV",Gradient Boosting,-1,8,0.3157894736842105,0.6066763425253991
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,8,0.5384615384615384,0.6712626995645864
+all 56 features (Phase 1),Gradient Boosting,56,9,0.4888888888888889,0.7108127721335269
+all 56 features (Phase 1),Random Forest (scratch),56,9,0.5116279069767442,0.7202467343976778
+duplicates removed,Gradient Boosting,43,9,0.4888888888888889,0.7122641509433962
+duplicates removed,Random Forest (scratch),43,9,0.5116279069767442,0.7380261248185777
+"mutual information, top k",Gradient Boosting,5,9,0.2857142857142857,0.6585631349782293
+"mutual information, top k",Random Forest (scratch),5,9,0.3783783783783784,0.6788824383164006
+"mutual information, top k",Gradient Boosting,10,9,0.41025641025641024,0.5863570391872279
+"mutual information, top k",Random Forest (scratch),10,9,0.5,0.6407837445573296
+"mutual information, top k",Gradient Boosting,15,9,0.37209302325581395,0.6335268505079825
+"mutual information, top k",Random Forest (scratch),15,9,0.32558139534883723,0.6219158200290276
+"mutual information, top k",Gradient Boosting,20,9,0.45,0.6219158200290276
+"mutual information, top k",Random Forest (scratch),20,9,0.37209302325581395,0.6418722786647316
+"mutual information, top k",Gradient Boosting,30,9,0.41025641025641024,0.6233671988388969
+"mutual information, top k",Random Forest (scratch),30,9,0.37209302325581395,0.6549346879535559
+permutation elimination,Gradient Boosting,35,9,0.46808510638297873,0.6901306240928883
+permutation elimination,Random Forest (scratch),35,9,0.4888888888888889,0.712989840348331
+permutation elimination,Gradient Boosting,30,9,0.4186046511627907,0.7445573294629899
+permutation elimination,Random Forest (scratch),30,9,0.4444444444444444,0.7405660377358491
+permutation elimination,Gradient Boosting,25,9,0.3902439024390244,0.6752539912917271
+permutation elimination,Random Forest (scratch),25,9,0.4186046511627907,0.6578374455732947
+permutation elimination,Gradient Boosting,20,9,0.3333333333333333,0.6425979680696662
+permutation elimination,Random Forest (scratch),20,9,0.4090909090909091,0.6302612481857764
+permutation elimination,Gradient Boosting,15,9,0.36363636363636365,0.6669085631349783
+permutation elimination,Random Forest (scratch),15,9,0.34782608695652173,0.5838171262699565
+permutation elimination,Gradient Boosting,10,9,0.3829787234042553,0.6313497822931785
+permutation elimination,Random Forest (scratch),10,9,0.4489795918367347,0.6219158200290276
+permutation elimination,Gradient Boosting,5,9,0.4090909090909091,0.6197387518142236
+permutation elimination,Random Forest (scratch),5,9,0.45454545454545453,0.6015965166908563
+"permutation, k chosen by nested CV",Gradient Boosting,-1,9,0.4090909090909091,0.6197387518142236
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,9,0.4090909090909091,0.6302612481857764
+all 56 features (Phase 1),Gradient Boosting,56,10,0.36,0.5674891146589259
+all 56 features (Phase 1),Random Forest (scratch),56,10,0.5531914893617021,0.6955732946298985
+duplicates removed,Gradient Boosting,43,10,0.35294117647058826,0.5674891146589259
+duplicates removed,Random Forest (scratch),43,10,0.5833333333333334,0.691944847605225
+"mutual information, top k",Gradient Boosting,5,10,0.35,0.630986937590711
+"mutual information, top k",Random Forest (scratch),5,10,0.36363636363636365,0.653846153846154
+"mutual information, top k",Gradient Boosting,10,10,0.4186046511627907,0.6640058055152395
+"mutual information, top k",Random Forest (scratch),10,10,0.44,0.6777939042089985
+"mutual information, top k",Gradient Boosting,15,10,0.4583333333333333,0.637155297532656
+"mutual information, top k",Random Forest (scratch),15,10,0.4897959183673469,0.7035558780841799
+"mutual information, top k",Gradient Boosting,20,10,0.425531914893617,0.6444121915820029
+"mutual information, top k",Random Forest (scratch),20,10,0.5882352941176471,0.711901306240929
+"mutual information, top k",Gradient Boosting,30,10,0.35294117647058826,0.5986937590711175
+"mutual information, top k",Random Forest (scratch),30,10,0.45454545454545453,0.6719883889695211
+permutation elimination,Gradient Boosting,35,10,0.375,0.5841799709724238
+permutation elimination,Random Forest (scratch),35,10,0.5283018867924528,0.7158925979680697
+permutation elimination,Gradient Boosting,30,10,0.4,0.548621190130624
+permutation elimination,Random Forest (scratch),30,10,0.5,0.6901306240928883
+permutation elimination,Gradient Boosting,25,10,0.4489795918367347,0.5595065312046444
+permutation elimination,Random Forest (scratch),25,10,0.49056603773584906,0.6854136429608129
+permutation elimination,Gradient Boosting,20,10,0.4166666666666667,0.5428156748911466
+permutation elimination,Random Forest (scratch),20,10,0.5,0.6886792452830189
+permutation elimination,Gradient Boosting,15,10,0.391304347826087,0.5217706821480407
+permutation elimination,Random Forest (scratch),15,10,0.4230769230769231,0.6723512336719883
+permutation elimination,Gradient Boosting,10,10,0.4166666666666667,0.5290275761973875
+permutation elimination,Random Forest (scratch),10,10,0.38461538461538464,0.6480406386066763
+permutation elimination,Gradient Boosting,5,10,0.5581395348837209,0.675253991291727
+permutation elimination,Random Forest (scratch),5,10,0.49230769230769234,0.6193759071117562
+"permutation, k chosen by nested CV",Gradient Boosting,-1,10,0.4166666666666667,0.5428156748911466
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,10,0.49230769230769234,0.6193759071117562
+all 56 features (Phase 1),Gradient Boosting,56,11,0.43478260869565216,0.6473149492017416
+all 56 features (Phase 1),Random Forest (scratch),56,11,0.42857142857142855,0.6712626995645864
+duplicates removed,Gradient Boosting,43,11,0.36363636363636365,0.6480406386066764
+duplicates removed,Random Forest (scratch),43,11,0.45,0.6832365747460089
+"mutual information, top k",Gradient Boosting,5,11,0.32432432432432434,0.5776487663280117
+"mutual information, top k",Random Forest (scratch),5,11,0.4897959183673469,0.6317126269956459
+"mutual information, top k",Gradient Boosting,10,11,0.3157894736842105,0.5457184325108854
+"mutual information, top k",Random Forest (scratch),10,11,0.4,0.6436865021770682
+"mutual information, top k",Gradient Boosting,15,11,0.35555555555555557,0.6015965166908563
+"mutual information, top k",Random Forest (scratch),15,11,0.3902439024390244,0.6694484760522497
+"mutual information, top k",Gradient Boosting,20,11,0.4186046511627907,0.6407837445573294
+"mutual information, top k",Random Forest (scratch),20,11,0.4186046511627907,0.6719883889695211
+"mutual information, top k",Gradient Boosting,30,11,0.4782608695652174,0.6248185776487664
+"mutual information, top k",Random Forest (scratch),30,11,0.5531914893617021,0.6505805515239478
+permutation elimination,Gradient Boosting,35,11,0.38095238095238093,0.656023222060958
+permutation elimination,Random Forest (scratch),35,11,0.5116279069767442,0.6973875181422351
+permutation elimination,Gradient Boosting,30,11,0.4583333333333333,0.7060957910014514
+permutation elimination,Random Forest (scratch),30,11,0.45454545454545453,0.6901306240928883
+permutation elimination,Gradient Boosting,25,11,0.4186046511627907,0.6799709724238026
+permutation elimination,Random Forest (scratch),25,11,0.45454545454545453,0.7100870827285922
+permutation elimination,Gradient Boosting,20,11,0.43478260869565216,0.6966618287373004
+permutation elimination,Random Forest (scratch),20,11,0.46511627906976744,0.7242380261248185
+permutation elimination,Gradient Boosting,15,11,0.37209302325581395,0.6777939042089987
+permutation elimination,Random Forest (scratch),15,11,0.45,0.7097242380261248
+permutation elimination,Gradient Boosting,10,11,0.46808510638297873,0.6748911465892597
+permutation elimination,Random Forest (scratch),10,11,0.4878048780487805,0.6955732946298985
+permutation elimination,Gradient Boosting,5,11,0.3684210526315789,0.6259071117561683
+permutation elimination,Random Forest (scratch),5,11,0.4897959183673469,0.7111756168359942
+"permutation, k chosen by nested CV",Gradient Boosting,-1,11,0.37209302325581395,0.6777939042089987
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,11,0.4897959183673469,0.7111756168359942
+all 56 features (Phase 1),Gradient Boosting,56,12,0.40816326530612246,0.6843251088534108
+all 56 features (Phase 1),Random Forest (scratch),56,12,0.5777777777777777,0.7568940493468794
+duplicates removed,Gradient Boosting,43,12,0.44,0.6879535558780843
+duplicates removed,Random Forest (scratch),43,12,0.5777777777777777,0.7536284470246734
+"mutual information, top k",Gradient Boosting,5,12,0.4,0.6582002902757621
+"mutual information, top k",Random Forest (scratch),5,12,0.5660377358490566,0.7623367198838897
+"mutual information, top k",Gradient Boosting,10,12,0.4583333333333333,0.5841799709724238
+"mutual information, top k",Random Forest (scratch),10,12,0.44,0.7021044992743106
+"mutual information, top k",Gradient Boosting,15,12,0.4,0.6074020319303338
+"mutual information, top k",Random Forest (scratch),15,12,0.4583333333333333,0.7198838896952104
+"mutual information, top k",Gradient Boosting,20,12,0.35555555555555557,0.6211901306240929
+"mutual information, top k",Random Forest (scratch),20,12,0.4444444444444444,0.7536284470246735
+"mutual information, top k",Gradient Boosting,30,12,0.32558139534883723,0.5994194484760522
+"mutual information, top k",Random Forest (scratch),30,12,0.4888888888888889,0.7177068214804064
+permutation elimination,Gradient Boosting,35,12,0.391304347826087,0.6799709724238026
+permutation elimination,Random Forest (scratch),35,12,0.5106382978723404,0.7463715529753265
+permutation elimination,Gradient Boosting,30,12,0.4166666666666667,0.7017416545718433
+permutation elimination,Random Forest (scratch),30,12,0.5,0.7510885341074021
+permutation elimination,Gradient Boosting,25,12,0.43137254901960786,0.6640058055152395
+permutation elimination,Random Forest (scratch),25,12,0.5106382978723404,0.7293178519593613
+permutation elimination,Gradient Boosting,20,12,0.44,0.6625544267053701
+permutation elimination,Random Forest (scratch),20,12,0.5217391304347826,0.7227866473149492
+permutation elimination,Gradient Boosting,15,12,0.46808510638297873,0.7017416545718432
+permutation elimination,Random Forest (scratch),15,12,0.5714285714285714,0.7394775036284471
+permutation elimination,Gradient Boosting,10,12,0.5,0.6708998548621191
+permutation elimination,Random Forest (scratch),10,12,0.5818181818181818,0.7373004354136429
+permutation elimination,Gradient Boosting,5,12,0.5957446808510638,0.7365747460087083
+permutation elimination,Random Forest (scratch),5,12,0.6101694915254238,0.7612481857764878
+"permutation, k chosen by nested CV",Gradient Boosting,-1,12,0.5957446808510638,0.7365747460087083
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,12,0.5714285714285714,0.7394775036284471
+all 56 features (Phase 1),Gradient Boosting,56,13,0.5238095238095238,0.6741654571843252
+all 56 features (Phase 1),Random Forest (scratch),56,13,0.41025641025641024,0.5881712626995647
+duplicates removed,Gradient Boosting,43,13,0.5116279069767442,0.6756168359941946
+duplicates removed,Random Forest (scratch),43,13,0.4,0.5881712626995645
+"mutual information, top k",Gradient Boosting,5,13,0.3157894736842105,0.5185050798258346
+"mutual information, top k",Random Forest (scratch),5,13,0.34615384615384615,0.5312046444121916
+"mutual information, top k",Gradient Boosting,10,13,0.41025641025641024,0.5986937590711175
+"mutual information, top k",Random Forest (scratch),10,13,0.40816326530612246,0.5711175616835994
+"mutual information, top k",Gradient Boosting,15,13,0.45,0.683599419448476
+"mutual information, top k",Random Forest (scratch),15,13,0.4090909090909091,0.5838171262699565
+"mutual information, top k",Gradient Boosting,20,13,0.45454545454545453,0.6647314949201742
+"mutual information, top k",Random Forest (scratch),20,13,0.4878048780487805,0.5903483309143687
+"mutual information, top k",Gradient Boosting,30,13,0.47619047619047616,0.6552975326560232
+"mutual information, top k",Random Forest (scratch),30,13,0.43902439024390244,0.5936139332365747
+permutation elimination,Gradient Boosting,35,13,0.45454545454545453,0.6538461538461539
+permutation elimination,Random Forest (scratch),35,13,0.4444444444444444,0.6589259796806965
+permutation elimination,Gradient Boosting,30,13,0.4090909090909091,0.6596516690856313
+permutation elimination,Random Forest (scratch),30,13,0.4888888888888889,0.6806966618287373
+permutation elimination,Gradient Boosting,25,13,0.4888888888888889,0.6719883889695211
+permutation elimination,Random Forest (scratch),25,13,0.4782608695652174,0.6694484760522497
+permutation elimination,Gradient Boosting,20,13,0.37209302325581395,0.6752539912917271
+permutation elimination,Random Forest (scratch),20,13,0.47619047619047616,0.682510885341074
+permutation elimination,Gradient Boosting,15,13,0.391304347826087,0.6331640058055152
+permutation elimination,Random Forest (scratch),15,13,0.5416666666666666,0.6647314949201742
+permutation elimination,Gradient Boosting,10,13,0.4782608695652174,0.6901306240928884
+permutation elimination,Random Forest (scratch),10,13,0.5306122448979592,0.6422351233671989
+permutation elimination,Gradient Boosting,5,13,0.46808510638297873,0.6600145137880987
+permutation elimination,Random Forest (scratch),5,13,0.4897959183673469,0.6868650217706822
+"permutation, k chosen by nested CV",Gradient Boosting,-1,13,0.391304347826087,0.6331640058055152
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,13,0.4897959183673469,0.6868650217706822
+all 56 features (Phase 1),Gradient Boosting,56,14,0.45,0.6944847605224964
+all 56 features (Phase 1),Random Forest (scratch),56,14,0.5641025641025641,0.7630624092888245
+duplicates removed,Gradient Boosting,43,14,0.43902439024390244,0.7068214804063859
+duplicates removed,Random Forest (scratch),43,14,0.55,0.7641509433962265
+"mutual information, top k",Gradient Boosting,5,14,0.46511627906976744,0.682510885341074
+"mutual information, top k",Random Forest (scratch),5,14,0.5,0.7031930333817126
+"mutual information, top k",Gradient Boosting,10,14,0.5,0.6647314949201741
+"mutual information, top k",Random Forest (scratch),10,14,0.45,0.6857764876632801
+"mutual information, top k",Gradient Boosting,15,14,0.5116279069767442,0.6806966618287374
+"mutual information, top k",Random Forest (scratch),15,14,0.47619047619047616,0.7097242380261248
+"mutual information, top k",Gradient Boosting,20,14,0.4878048780487805,0.6734397677793904
+"mutual information, top k",Random Forest (scratch),20,14,0.5238095238095238,0.7285921625544266
+"mutual information, top k",Gradient Boosting,30,14,0.5116279069767442,0.7184325108853411
+"mutual information, top k",Random Forest (scratch),30,14,0.5581395348837209,0.7750362844702468
+permutation elimination,Gradient Boosting,35,14,0.5116279069767442,0.7692307692307693
+permutation elimination,Random Forest (scratch),35,14,0.5116279069767442,0.7213352685050798
+permutation elimination,Gradient Boosting,30,14,0.5116279069767442,0.7460087082728593
+permutation elimination,Random Forest (scratch),30,14,0.4878048780487805,0.7275036284470247
+permutation elimination,Gradient Boosting,25,14,0.5365853658536586,0.7525399129172714
+permutation elimination,Random Forest (scratch),25,14,0.4878048780487805,0.7089985486211902
+permutation elimination,Gradient Boosting,20,14,0.5365853658536586,0.7597968069666182
+permutation elimination,Random Forest (scratch),20,14,0.5116279069767442,0.7387518142235123
+permutation elimination,Gradient Boosting,15,14,0.5909090909090909,0.7743105950653121
+permutation elimination,Random Forest (scratch),15,14,0.5581395348837209,0.7579825834542815
+permutation elimination,Gradient Boosting,10,14,0.5853658536585366,0.7590711175616836
+permutation elimination,Random Forest (scratch),10,14,0.5957446808510638,0.7601596516690856
+permutation elimination,Gradient Boosting,5,14,0.45,0.7213352685050798
+permutation elimination,Random Forest (scratch),5,14,0.6086956521739131,0.7449201741654572
+"permutation, k chosen by nested CV",Gradient Boosting,-1,14,0.5909090909090909,0.7743105950653121
+"permutation, k chosen by nested CV",Random Forest (scratch),-1,14,0.6086956521739131,0.7449201741654572
